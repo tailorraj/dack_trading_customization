@@ -136,7 +136,11 @@ app_license = "mit"
 # Document Events
 # ---------------
 # Hook on document methods and events
-
+doc_events = {
+	"File": {
+		"before_insert": "dacktrading_customization.overrides.file_naming.rename_file_before_insert",
+	}
+}
 # doc_events = {
 # 	"*": {
 # 		"on_update": "method",
